@@ -13,6 +13,7 @@
 
 ## Notas
 
+- [Tu cliente no ve canales. Ve un solo negocio.](https://melisafranzotti.com.ar/notas/el-cliente-no-ve-canales/): qué es la atención omnicanal para una pyme, por qué estar en todos los canales no alcanza y qué hace falta para atender por cliente y no por canal (30/11/2026).
 - [Responder rápido ya no alcanza. Responder con contexto, sí.](https://melisafranzotti.com.ar/notas/responder-con-contexto/): por qué la velocidad de respuesta dejó de ser un diferencial en la atención por WhatsApp y qué nota el cliente cuando le responden sin contexto (20/11/2026).
 - [Todas las notas](https://melisafranzotti.com.ar/notas/)
 
